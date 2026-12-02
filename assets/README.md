@@ -1,0 +1,1 @@
+Local images used by the minisite are stored in this folder.
